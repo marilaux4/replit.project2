@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+/public/uploads/brand/*
+!/public/uploads/brand/.gitkeep
+/public/uploads/assets/*
+!/public/uploads/assets/.gitkeep
+/public/uploads/generated/*
+!/public/uploads/generated/.gitkeep
+
+.DS_Store
